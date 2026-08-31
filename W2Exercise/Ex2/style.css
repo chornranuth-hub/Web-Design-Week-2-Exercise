@@ -1,0 +1,42 @@
+body {
+    border: 2px solid;
+    width: 320px;
+    height: 550px;
+}
+
+#Description {
+    text-align: center;
+}
+
+.spancon {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.stats h3{
+    padding:  0% 25%;
+}
+
+.profile {
+    padding: 0% 30%;;
+    width: 120px;
+    border-radius: 100%;
+}
+
+hr {
+    margin: 0% 10%;
+}
+
+button {
+    margin: 5% 35%;
+    padding: 10px 8px;
+    border-radius: 10px;
+    background-color: aliceblue;
+    border: 2px solid;
+    border-color: rgb(188, 194, 200);
+}
+
+button:hover {
+    background-color: rgb(185, 201, 201);
+}

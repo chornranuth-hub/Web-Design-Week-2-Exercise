@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    padding: 35px;
+}
+
+
+.container {
+    background-color: gray;
+    width: 500px;
+    padding: 30px 80px;
+    margin: auto;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 22px;
+    border-radius: 10px;
+}
+
+.card p {
+    margin: 0 0 15px 0;
+}
+
+button {
+    background-color: #008c8c;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+.orange {
+    background-color: orange;
+}
+
+
+.purple {
+    background-color: purple;
+}
+
+button:hover {
+    opacity: 0.7;
+}
